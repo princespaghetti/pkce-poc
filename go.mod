@@ -3,7 +3,7 @@ module pkce-poc
 go 1.26.1
 
 require (
-	github.com/auth0/go-jwt-middleware/v3 v3.4.0
+	github.com/auth0/go-jwt-middleware/v3 v3.4.1
 	github.com/spf13/cobra v1.10.2
 	github.com/zalando/go-keyring v0.2.8
 )
